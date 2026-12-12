@@ -22,7 +22,7 @@ const Navigation = () => {
         </li>
         <li>
           <NavLink to="https://github.com/vikadmin88/goit-react-hw-05" className={buildLinkClass}>
-            (c)ViktorK
+            ViktorK (c)
           </NavLink>
         </li>
       </ul>
